@@ -1,0 +1,3 @@
+# 프로젝트 폴더 안에서 작업하고, 승인되지 않은 명령은 실행하지 않는다.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"

@@ -1,0 +1,36 @@
+# 비밀 정보 및 개인별 설정
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+.claude/settings.local.json
+.mcp.json
+.vscode/mcp.json
+
+# 상담 데이터 및 로컬 저장소
+/data/
+/counseling-data/
+/exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# VS Code 및 운영체제
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 임시 파일
+~$*
+*.tmp
